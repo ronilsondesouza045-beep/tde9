@@ -6,7 +6,8 @@ Não é afiliado à IMVU. Créditos e licença no fim do documento.
 
 ## Download
 
-- **Instalador:** `TDE9-1.4.3-554.8.exe` (46 MB) — está na aba [Releases](../../releases/latest).
+- **Instalador:** [TDE9-1.4.3-554.8.exe](https://github.com/ronilsondesouza045-beep/tde9/releases/download/v1.4.3-554.8/TDE9-1.4.3-554.8.exe) (46 MB).
+- **Código-fonte da build:** [TDE9-1.4.3-554.8-source.zip](https://github.com/ronilsondesouza045-beep/tde9/releases/download/v1.4.3-554.8/TDE9-1.4.3-554.8-source.zip).
 - **SHA-256:** `6E251BBFFA7E9DC0AA1A8656B86DFC8A231E9EB3872A043CC78D3CBE18D3BA82`
 - **Fonte desta build:** T5DE 1.4.3, commit `35a6e9e` (`raphagoo/t5de`), base `dhkatz/t5de` (MPL-2.0).
 
